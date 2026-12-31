@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c14">
+<title>BOARDLY — Le monde des jeux</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">BOARD<span>LY.</span></a>
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#about">À propos</a>
+  </nav>
+  <button id="themeBtn">☼</button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">✦ UNIVERS DES JEUX DE SOCIÉTÉ</span>
+    <h1>Le jeu commence <span>ici.</span></h1>
+    <p>Découvre, explore et compare des centaines de jeux de société.</p>
+    <a href="#catalogue" class="primary-btn">Explorer les jeux ↗</a>
+  </div>
+  <div class="hero-art">
+    <div>🎲</div><div>♟️</div><div>🃏</div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><strong id="totalGames">0</strong><span>Jeux</span></div>
+  <div><strong>5</strong><span>Catégories</span></div>
+  <div><strong>∞</strong><span>Découvertes</span></div>
+</section>
+
+<main id="catalogue">
+  <span class="eyebrow">NOTRE COLLECTION</span>
+  <h2>Explorer les jeux</h2>
+
+  <div class="search-panel">
+    <input id="search" placeholder="🔎 Rechercher un jeu...">
+    <select id="sort">
+      <option value="name">Ordre alphabétique</option>
+      <option value="duration">Durée croissante</option>
+      <option value="players">Nombre de joueurs</option>
+    </select>
+  </div>
+
+  <div class="filters">
+    <button class="active" data-category="Tous">Tous</button>
+    <button data-category="Stratégie">Stratégie</button>
+    <button data-category="Ambiance">Ambiance</button>
+    <button data-category="Famille">Famille</button>
+    <button data-category="Coopératif">Coopératif</button>
+    <button data-category="Cartes">Cartes</button>
+  </div>
+
+  <p id="results"></p>
+  <div class="grid" id="games"></div>
+</main>
+
+<section class="about" id="about">
+  <span class="eyebrow">À PROPOS</span>
+  <h2>BOARDLY, c'est quoi ?</h2>
+  <p>Un espace dédié à la découverte des jeux de société. Trouve les informations essentielles pour choisir ta prochaine partie.</p>
+</section>
+
+<footer>
+  <div class="logo">BOARD<span>LY.</span></div>
+  <p>Le plaisir de jouer commence par la découverte.</p>
+  <small>© 2026 BOARDLY</small>
+</footer>
+
+<div class="modal-bg" id="modal">
+  <div class="modal">
+    <button id="closeModal" class="close">✕</button>
+    <div id="modalEmoji" class="modal-emoji"></div>
+    <span id="modalCategory" class="tag"></span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDescription"></p>
+    <div class="modal-info">
+      <div><small>JOUEURS</small><strong id="modalPlayers"></strong></div>
+      <div><small>DURÉE</small><strong id="modalDuration"></strong></div>
+      <div><small>ÂGE</small><strong id="modalAge"></strong></div>
+      <div><small>MÉCANIQUE</small><strong id="modalMechanic"></strong></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
